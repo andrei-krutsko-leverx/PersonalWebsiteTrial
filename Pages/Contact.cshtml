@@ -1,0 +1,53 @@
+﻿@page
+@model PersonalWebsiteTrial.Pages.ContactModel
+@{
+    ViewData["Title"] = "Contact";
+}
+
+<div class="container marketing">
+    <hr class="featurette-divider">
+    <div class="row featurette">
+        <div class="col-lg-6">
+            <div class="panel panel-default">
+                <div class="text-center header">
+                    <br /><h2>Contact Form</h2>
+                </div>
+                <div class="panel-body text-center">
+                    <form method="post">
+                        <label>Your Name and Surname:</label>
+                        <input type="text" name="Name" class="form-control" required />
+                        <br /><br />
+                        <label>Contact Information:</label>
+                        <input type="email" name="Email" class="form-control" required />
+                        <br /><br />
+                        <label>Your Message:</label>
+                        <br /><br />
+                        <textarea name="MessageText" rows="6" class="form-control" required></textarea>
+                        <br /><br />
+                        <button type="submit" class="btn btn-primary">Send</button>
+                        <br /><br />
+                        @if (!string.IsNullOrEmpty(Model.StatusMessage))
+                        {
+                            <div class="alert alert-info">@Model.StatusMessage</div>
+                        }
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="panel panel-default">
+                <div class="text-center header">
+                    <br /><h2>Location</h2>
+                </div>
+                <div class="panel-body text-center">
+                    <hr />
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe class="embed-responsive-item" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12047.658857052824!2d29.11902322990917!3d40.98334831732568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cac8a7d44b6587%3A0x208a1d8ff0bf7e10!2zQXRhxZ9laGlyLCBLw7zDp8O8a2Jha2thbGvDtnksIDM0NzUwIEF0YcWfZWhpci_EsHN0YW5idWw!5e0!3m2!1str!2str!4v1470691639284" width="500" height="450" frameborder="0" style="border:0"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr class="featurette-divider">
+</div>
+
