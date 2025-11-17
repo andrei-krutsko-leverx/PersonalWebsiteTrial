@@ -1,0 +1,77 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PersonalWebsiteModern
+build_property.RootNamespace = PersonalWebsiteModern
+build_property.ProjectDir = C:\my-drive\PersonalWebsiteTrial\PersonalWebsiteModern\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\my-drive\PersonalWebsiteTrial\PersonalWebsiteModern
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/EducationFearArticle.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRWR1Y2F0aW9uRmVhckFydGljbGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Patent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGF0ZW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Projects.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Publications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHVibGljYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Resume.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzdW1lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Turbo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHVyYm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Upload.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXBsb2FkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/my-drive/PersonalWebsiteTrial/PersonalWebsiteModern/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-71add7o6x0
