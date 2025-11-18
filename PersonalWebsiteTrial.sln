@@ -1,9 +1,10 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 16
 VisualStudioVersion = 16.0.32901.82
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonalWebsiteTrial", "PersonalWebsiteTrial.csproj", "{831120C8-97EE-4BB9-9051-0FE0C0D7330A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModernizedApp", "ModernizedApp\ModernizedApp.csproj", "{B0C9A0A2-5A1D-4F2F-9E4B-1234567890AB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +16,10 @@ Global
 		{831120C8-97EE-4BB9-9051-0FE0C0D7330A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{831120C8-97EE-4BB9-9051-0FE0C0D7330A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{831120C8-97EE-4BB9-9051-0FE0C0D7330A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0C9A0A2-5A1D-4F2F-9E4B-1234567890AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0C9A0A2-5A1D-4F2F-9E4B-1234567890AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0C9A0A2-5A1D-4F2F-9E4B-1234567890AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0C9A0A2-5A1D-4F2F-9E4B-1234567890AB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
